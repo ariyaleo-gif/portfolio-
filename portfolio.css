@@ -1,0 +1,533 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 95%;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 1000;
+}
+
+.header .logo {
+    color: #fff;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: #fff;
+    margin-left: 35px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: .2s;
+    animation: slidebottom .5s ease forwards;
+    animation-delay: calc(.3s *var(--i));
+    opacity: 0;
+}
+
+@keyframes slidebottom {
+    0% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY();
+        opacity: 1;
+    }
+}
+
+.navbar a:hover {
+    color: grey;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+section {
+    padding: 100px 50px;
+    min-height: 100vh;
+}
+
+.home {
+    background: #0f0f0f;
+    color: white;
+    text-align: center;
+    background: url(abstract-black-lines-geometric-background_677411-2748.jpg );
+}
+
+.homecontent {
+    position: absolute;
+    top: 300px;
+}
+
+.homecontent h3 {
+    font-weight: 500;
+    font-size: 35px;
+    animation: slideright 1s ease forwards;
+    opacity: 0;
+    text-align: left;
+}
+
+.homecontent h1 {
+    font-weight: 600;
+    font-size: 45px;
+    color: grey;
+    margin: -3px 0;
+    animation: slideright 1s ease forwards;
+    cursor: default;
+    opacity: 0;
+    text-align: left;
+}
+
+.homecontent p {
+    font-size: 25px;
+    animation: slideright 1s ease forwards;
+    cursor: default;
+    opacity: 0;
+    text-align: left;
+}
+
+.about,
+.skills,
+.project,
+.contact {
+    background: url(abstract-black-lines-geometric-background_677411-2748.jpg );
+    color: white;
+}
+
+.homecontent img {
+    border-radius: 50%;
+    position: absolute;
+    right: -600px;
+    top: -100px;
+    animation: slidetop 1s ease forwards;
+    opacity: 0;
+    cursor: default;
+    transition: .2s;
+}
+
+.homecontent img:hover {
+    box-shadow: 1px 1px 10px grey, 1px 1px 30px grey,
+        1px 1px 50px grey, 1px 1px 70px grey;
+    transform: translateY(-10px);
+}
+
+.homesci a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: grey;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    position: absolute;
+    left: 3px;
+    animation: slideright 1s ease forwards;
+    cursor: pointer;
+    opacity: 0;
+}
+
+.homesci a:hover {
+    box-shadow: 1px 1px 10px grey, 1px 1px 30px grey,
+        1px 1px 50px grey, 1px 1px 70px grey;
+}
+
+.about-text {
+    position: absolute;
+    left: 40;
+    padding: 110;
+    top: 1000;
+    color: white;
+}
+
+.about h1 {
+    position: absolute;
+    top: -150px;
+    align-items: center;
+    justify-items: center;
+    left: 550px;
+    width: 500px;
+    font-size: 60px;
+}
+
+.about p {
+    align-items: center;
+    display: flex;
+    font-size: 25px;
+    width: 400px;
+    padding: 40px;
+    box-shadow: 1px 1px 20px grey;
+    border-radius: 20px;
+    transition: .2s;
+}
+
+.about p:hover {
+    box-shadow: 1px 1px 20px grey, 1px 1px 40px grey, 1px 1px 670px grey;
+    transform: translateY(-10px);
+}
+
+.about span {
+    color: grey;
+}
+
+.about img {
+    position: absolute;
+    left: 1000px;
+    top: 120px;
+    box-shadow: 1px 1px 20px grey,
+        1px 1px 40px grey, 1px 1px 60px grey;
+}
+
+.skils {
+    display: grid;
+    color: #ededed;
+    position: absolute;
+    top: 2000;
+    padding: 40;
+    scroll-margin-top: 80px;
+}
+
+.skils h1 {
+    position: absolute;
+    top: -150px;
+    align-items: center;
+    justify-items: center;
+    left: 550px;
+    width: 500px;
+    font-size: 60px;
+}
+
+.skils span {
+    color: grey;
+}
+
+.skill-divsion {
+    position: inline-block;
+    padding-left: 100px;
+
+}
+
+.skill-list {
+    display: inline-block;
+    width: 300px;
+    padding: 50px;
+    align-items: center;
+    text-align: center;
+    background: transparent;
+    box-shadow: 1px 1px 20px grey;
+    transition: .2s;
+}
+
+.skill-list:hover {
+    box-shadow: 1px 1px 20px tomato;
+    transform: translateY(-10px);
+}
+
+.skill-list h4 {
+    font-size: 20px;
+    padding: 10px;
+    letter-spacing: 2px;
+    font-weight: 800px;
+}
+
+.skill-list p {
+    font-weight: 500px;
+    font-size: 15px;
+}
+
+.btnbox a {
+    color: #ededed;
+    background: grey;
+    border-radius: 40px;
+    padding: 8px;
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    align-items: center;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: .1s ease-in-out;
+}
+
+.btnbox a:hover {
+    box-shadow: 1px 1px 20px tomato;
+    color: tomato;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container {
+    margin-top: 500px;
+    width: 600px;
+    padding: 75px 90px;
+    margin-left: 330px;
+}
+
+.headingp {
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+    text-underline-offset: 10px;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.bar {
+    font-size: 23px;
+    color: white;
+}
+
+.technical-bars .bar {
+    margin: 40px 0;
+}
+
+.technical-bars .bar .info {
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.technical-bars .bar .info span {
+    font-size: 18px;
+    font-weight: 500px;
+    animation: showtext 0.5s linear forwards;
+    animation-delay: calc(.3s *var(--i));
+    opacity: 0;
+}
+
+.technical-bars .bar .progress-line {
+    position: relative;
+    border-radius: 10px;
+    width: 100%;
+    height: 5px;
+    background-color: grey;
+    overflow: hidden;
+}
+
+.technical-bars .bar .progress-line span {
+    position: absolute;
+    height: 100%;
+    border-radius: 10px;
+    background-color: #fff;
+    width: 0%;
+    animation: fillbar 5s ease forwards;
+}
+.contact-heading
+{
+    font-size: 70px;
+    font-weight: 500px;
+}
+.contact-heading span{
+    color: grey;
+}
+.feedback h3{
+    font-weight: 500px;
+    font-size: 30px;
+}
+.feedback p{
+    width: 400px;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+.inputf
+{
+    display: inline-block;
+    width: 200px;
+    margin-left: 900px;
+    position: absolute;
+    top: 4500px;
+    
+}
+.message h1{
+    width: 500px;
+    font-weight: 100px;
+    font-size: 25px;
+}
+.name
+{
+    width: 400px;
+    height: 50px;
+    background-color: transparent;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    border-bottom: 1px grey solid;
+    outline: none;
+    color: #fff;
+}
+.email
+{
+    width: 400px;
+    height: 50px;
+    background-color: transparent;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    border-bottom: 1px grey solid;
+    outline: none;
+    color: #fff;
+}
+.messagefeedback
+{
+    width: 400px;
+    height: 50px;
+    background-color: transparent;
+    border: 1px grey solid;
+    outline: none;
+    color: #fff;
+}
+.message button{
+    width: 400px;
+    height: 50px;
+    margin-top: 20px;
+}
+.message button
+{
+    background: transparent;
+    color: grey;
+     border-left: none;
+    border-top: none;
+    border-right: none;
+    border-bottom: 1px grey solid;
+}
+@keyframes showtext {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fillbar {
+    to {
+        width: var(--percent);
+    }
+}
+
+@keyframes slidetop {
+    0% {
+        transform: translatex(100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translatex();
+        opacity: 1;
+    }
+}
+
+@keyframes slideright {
+    0% {
+        transform: translatex(-100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translatex();
+        opacity: 1;
+    }
+}
+@media (max-width: 1024px) {
+    .navbar a {
+        font-size: 16px;
+        margin-left: 15px;
+    }
+
+    .homecontent h1 {
+        font-size: 35px;
+    }
+
+    .about h1,
+    .skills h1,
+    .contact-heading {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px 5%;
+    }
+
+    .navbar {
+        margin-top: 10px;
+    }
+
+    .homecontent h1 {
+        font-size: 28px;
+    }
+
+    .homecontent p {
+        font-size: 16px;
+    }
+
+    .skill-divsion {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill-list {
+        width: 90%;
+    }
+
+    .about img {
+        width: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 20px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        margin-left: 10px;
+    }
+
+    .homecontent h1 {
+        font-size: 22px;
+    }
+
+    .homecontent p {
+        font-size: 14px;
+    }
+
+    .img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .about p {
+        font-size: 14px;
+    }
+
+    .skill-list p {
+        font-size: 13px;
+    }
+
+    .message input,
+    .message button {
+        max-width: 90%;
+    }
+}

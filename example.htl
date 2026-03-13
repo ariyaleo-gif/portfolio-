@@ -1,0 +1,103 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo">PORTFOLIO</a>
+
+        <nav class="navbar">
+            <a href="#home" style="--i:1">HOME</a>
+            <a href="#about" style="--i:2">ABOUT</a>
+            <a href="#skill" style="--i:3">SKILL</a>
+            <a href="#portfolio" style="--i:4">PORTFOLIO</a>
+            <a href="#contact" style="--i:5">CONTACT</a>
+        </nav>
+    </header>
+    <section class="home" id="home">
+        <div class="homecontent">
+            <img class="img" src="1000144697.jpg" alt="">
+            <h3>Hey, it's me</h3>
+            <h1>HARIYA NALLA PERUMAL</h1>
+            <p>i'm a web designer
+                <br> expertise to create websites and frontend website design, and many more.......
+            </p>
+            <div class="homesci">
+                <a href="#">MORE ABOUT ME</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="about-text">
+            <h1>ABOUT <span>ME</span></h1>
+            <p>I am a passionate frontend developer and a student eager to build creative and responsive web
+                interfaces. I enjoy turning ideas into interactive designs using HTML, CSS, and JavaScript. As a
+                learner, I constantly explore new frameworks and technologies to improve my skills. I believe in
+                writing clean, user-friendly code that enhances user experience. My goal is to grow as a developer
+                and contribute to real-world web projects with innovation and dedication.</p>
+            <img src="553-5535032_html-css-javascript-logo-clipart.png" alt="">
+            <div class="homesci">
+                <a href="#">MORE ABOUT ME</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="skill" id="s">
+        <div class="skills">
+            <h1>MY <span>SKILLS</span></h1>
+            <div class="skill-divsion">
+                <div class="skill-list">
+                    <h4>HTML</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero eum asperiores culpa fuga
+                        repellat sit! Nemo aliquid dolorem in optio eos minima dolorum iste beatae assumenda sequi
+                        asperiores vero voluptatibus nam dolores facere id mollitia quam tempore dolore tenetur aut ad
+                        possimus, adipisci saepe. Assumenda sint quae doloribus accusamus quam a harum voluptatem
+                        nesciunt facilis ducimus sed ipsum ratione mollitia laborum molestiae, culpa placeat. Tenetur
+                        nam mollitia magni ducimus tempore debitis perferendis deserunt eius placeat qui dicta numquam
+                        illum voluptates, nobis culpa dolorem quo hic voluptatibus aliquid voluptatem quos quam ab
+                        quaerat? Reprehenderit sint mollitia fuga laborum iure eos ipsam.</p>
+                    <div class="btnbox">
+                        <a href="#">LEARN MORE</a>
+                    </div>
+                </div>
+                <div class="skill-list">
+                    <h4>CSS</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero eum asperiores culpa fuga
+                        repellat sit! Nemo aliquid dolorem in optio eos minima dolorum iste beatae assumenda sequi
+                        asperiores vero voluptatibus nam dolores facere id mollitia quam tempore dolore tenetur aut ad
+                        possimus, adipisci saepe. Assumenda sint quae doloribus accusamus quam a harum voluptatem
+                        nesciunt facilis ducimus sed ipsum ratione mollitia laborum molestiae, culpa placeat. Tenetur
+                        nam mollitia magni ducimus tempore debitis perferendis deserunt eius placeat qui dicta numquam
+                        illum voluptates, nobis culpa dolorem quo hic voluptatibus aliquid voluptatem quos quam ab
+                        quaerat? Reprehenderit sint mollitia fuga laborum iure eos ipsam.</p>
+                    <div class="btnbox">
+                        <a href="#">LEARN MORE</a>
+                    </div>
+                </div>
+                <div class="skill-list">
+                    <h4>JAVA SCRIPT</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero eum asperiores culpa fuga
+                        repellat sit! Nemo aliquid dolorem in optio eos minima dolorum iste beatae assumenda sequi
+                        asperiores vero voluptatibus nam dolores facere id mollitia quam tempore dolore tenetur aut ad
+                        possimus, adipisci saepe. Assumenda sint quae doloribus accusamus quam a harum voluptatem
+                        nesciunt facilis ducimus sed ipsum ratione mollitia laborum molestiae, culpa placeat. Tenetur
+                        nam mollitia magni ducimus tempore debitis perferendis deserunt eius placeat qui dicta numquam
+                        illum voluptates, nobis culpa dolorem quo hic voluptatibus aliquid voluptatem quos quam ab
+                        quaerat? Reprehenderit sint mollitia fuga laborum iure eos ipsam.</p>
+                    <div class="btnbox">
+                        <a href="#">LEARN MORE</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
